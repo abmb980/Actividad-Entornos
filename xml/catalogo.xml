@@ -3,7 +3,7 @@
     <item id="1">
         <titulo>El nombre del viento</titulo>
         <autor>Patrick Rothfuss</autor>
-        <categoria>Fantasia</categoria>
+        <categoria>Fantasia Epica</categoria> // Categoría del libro modificada
         <precio>20.00</precio>
     </item>
     <item id="2">
@@ -12,7 +12,7 @@
         <categoria>Ciencia Ficcion</categoria>
         <precio>15.00</precio>
     </item>
-    
+
     // Nuevo libro agregado al catálogo
     <item id="3">
         <titulo>Dune</titulo>
