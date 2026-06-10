@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo>
+    <item id="1">
+        <titulo>El nombre del viento</titulo>
+        <autor>Patrick Rothfuss</autor>
+        <categoria>Fantasia</categoria>
+        <precio>20.00</precio>
+    </item>
+    <item id="2">
+        <titulo>Fundacion</titulo>
+        <autor>Isaac Asimov</autor>
+        <categoria>Ciencia Ficcion</categoria>
+        <precio>15.00</precio>
+    </item>
+</catalogo>
