@@ -12,4 +12,19 @@
         <categoria>Ciencia Ficcion</categoria>
         <precio>15.00</precio>
     </item>
+    
+    // Nuevo libro agregado al catálogo
+    <item id="3">
+        <titulo>Dune</titulo>
+        <autor>Frank Herbert</autor>
+        <categoria>Ciencia Ficcion</categoria>
+        <precio>18.00</precio>
+    </item>
+
+    <item id="4">
+        <titulo>1984</titulo>
+        <autor>George Orwell</autor>
+        <categoria>Distopia</categoria>
+        <precio>12.00</precio>
+    </item>
 </catalogo>
