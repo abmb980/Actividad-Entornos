@@ -1,16 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <catalogo>
     <item id="1">
+<<<<<<< HEAD
         <titulo>El nombre del viento - Saga cronica</titulo> // Cambiamos el nombre del libro para crear en conflicto
        <autor>Patrick Rothfuss</autor>
         <categoria>Fantasia Epica</categoria> // Categoría del libro modificada
         <precio>20.00</precio>
+=======
+        <titulo>El nombre del viento - Edicion Especial</titulo> // Titulo de libro modificado
+        <autor>Patrick Rothfuss</autor>
+        <categoria>Fantasia</categoria>
+        <precio>25.00</precio> // precio del libro modificado de 20 a 25
+>>>>>>> precios
     </item>
     <item id="2">
         <titulo>Fundacion</titulo>
         <autor>Isaac Asimov</autor>
         <categoria>Ciencia Ficcion</categoria>
-        <precio>15.00</precio>
+        <precio>17.00</precio> // precio del libro modificado 15 a 17
     </item>
 
     // Nuevo libro agregado al catálogo
